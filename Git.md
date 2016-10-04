@@ -10,7 +10,7 @@ Aller chercher les modifications faites par les autres **à faire avant de comme
 `git add file`, `git add folder/*`  
 Ajoute un nouveau fichier au repo ou un dossier et tout ses sous-fichiers.
 
-`git commit -a -m "Nouveau Commit"`
+`git commit -a -m "Nouveau Commit"`  
 Prépare la soumissions des modifications, -a ajoute toutes les nouvelles modifs et le message est obligatoire.
 
 `git push`  
