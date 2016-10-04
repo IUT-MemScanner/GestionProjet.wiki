@@ -25,11 +25,17 @@
 * & # \ _ % { }
 
 ## Liste
-* Utilisation d'une macro perso
-* \bi 
-* \ii blabla
-* \ii blbalabala
-* \ei
+### macro perso
+\bi  
+\ii blabla  
+\ii blbalabala  
+\ei  
+
+### syntaxe normale
+\begin{itemize}  
+\item blabla  
+\item blablablabla 
+\end{itemize}
 
 ## Caractères spéciaux
 * Majuscules accentuées : \`E pour È
