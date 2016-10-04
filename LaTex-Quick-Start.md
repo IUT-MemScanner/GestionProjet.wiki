@@ -2,6 +2,8 @@
 
 ## Doc
 https://openclassrooms.com/courses/redigez-des-documents-de-qualite-avec-latex
+Conseil : Traiter l'intro et la première partie (sur l'utilisation basique de LaTeX), puis piocher dans le document les infos pour traiter les cas particuliers au besoin (tableaux, figures, maths, biblio, etc.)
+
 
 ## Commandes diverses
 Commentaire : %
@@ -15,6 +17,8 @@ Note de pied de page : \footnote{} (Penser à mettre un point à la fin de sa no
 \subsection
 \paragraph
 \subparagraph
+Ligne vide (2 retours chariots) : paragraphe (au sens typo)
+\\ ou \newline : retour à la ligne 
 
 ## Caractères sémantiques
 Les annuler en les précédents d'un backslash
@@ -26,5 +30,9 @@ Utilisation d'une macro perso
 \ii blabla
 \ii blbalabala
 \ei
+
+## Caractères spéciaux
+Majuscules accentuées : \`E pour È
+http://deuns.chez.com/latex/carac.html
 
 
