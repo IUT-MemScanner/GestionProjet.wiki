@@ -34,7 +34,7 @@
 ### syntaxe normale
 \begin{itemize}  
 \item blabla  
-\item blablablabla 
+\item blablablabla  
 \end{itemize}
 
 ## Caractères spéciaux
