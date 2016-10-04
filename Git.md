@@ -18,3 +18,5 @@ Soumet son/ses commits à github et à ses collaborateurs.
 
 `git status`  
 Regarder ou on en est par rapport au autres (au moment du pull), les mises à jour éventuelles (faite après son pull) ne sont pas prises en compte.
+
+**[Documentation Git](https://git-scm.com/)**
