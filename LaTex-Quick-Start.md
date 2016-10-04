@@ -1,38 +1,38 @@
 # Memento Latex
 
 ## Doc
-https://openclassrooms.com/courses/redigez-des-documents-de-qualite-avec-latex
-Conseil : Traiter l'intro et la première partie (sur l'utilisation basique de LaTeX), puis piocher dans le document les infos pour traiter les cas particuliers au besoin (tableaux, figures, maths, biblio, etc.)
+* https://openclassrooms.com/courses/redigez-des-documents-de-qualite-avec-latex
+* Conseil : Traiter l'intro et la première partie (sur l'utilisation basique de LaTeX), puis piocher dans le document les infos pour traiter les cas particuliers au besoin (tableaux, figures, maths, biblio, etc.)
 
 
 ## Commandes diverses
-Commentaire : %
-"Italique" : \emph{}
-Note de pied de page : \footnote{} (Penser à mettre un point à la fin de sa note de pied de page ..)
+* Commentaire : %
+* "Italique" : \emph{}
+* Note de pied de page : \footnote{} (Penser à mettre un point à la fin de sa note de pied de page ..)
 
 ## Niveaux de titre
-\part
-\chapter
-\section
-\subsection
-\paragraph
-\subparagraph
-Ligne vide (2 retours chariots) : paragraphe (au sens typo)
-\\ ou \newline : retour à la ligne 
+* \part{}
+* \chapter{}
+* \section{}
+* \subsection{}
+* \paragraph{}
+* \subparagraph{}
+* Ligne vide (2 retours chariots) : paragraphe (au sens typo)
+* \\ ou \newline : retour à la ligne 
 
 ## Caractères sémantiques
-Les annuler en les précédents d'un backslash
-& # \ _ % { }
+* Les annuler en les précédents d'un backslash
+* & # \ _ % { }
 
 ## Liste
-Utilisation d'une macro perso
-\bi 
-\ii blabla
-\ii blbalabala
-\ei
+* Utilisation d'une macro perso
+* \bi 
+* \ii blabla
+* \ii blbalabala
+* \ei
 
 ## Caractères spéciaux
-Majuscules accentuées : \`E pour È
-http://deuns.chez.com/latex/carac.html
+* Majuscules accentuées : \`E pour È
+* http://deuns.chez.com/latex/carac.html
 
 
