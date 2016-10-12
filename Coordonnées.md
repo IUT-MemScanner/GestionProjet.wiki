@@ -1,6 +1,5 @@
 ## TAUNAY Rémi 
 * rems.v1@gmail.com
-* github : ReedShalazi
 
 ## MONNET Alexis
 * alexis.monnet@gmail.com
