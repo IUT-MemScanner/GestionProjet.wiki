@@ -1,9 +1,6 @@
 ## TAUNAY Rémi 
 * rems.v1@gmail.com
-* si certains me cherchent à toute heure --> teamspeak : alterisia.fr 
-teamspeak, skype, mumble, discord, curse
 * github : ReedShalazi
-* 07 50 99 21 60
 
 ## MONNET Alexis
 * alexis.monnet@gmail.com
