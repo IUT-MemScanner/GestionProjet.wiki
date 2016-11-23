@@ -38,7 +38,8 @@
 \end{itemize}
 
 ## Caractères spéciaux
-* Majuscules accentuées : \`E pour È
+* Caractères accentués : principe général :  \\`E pour È
+* Caractères divers : \oe, ...
 * http://deuns.chez.com/latex/carac.html
 
 
