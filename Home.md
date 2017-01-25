@@ -1,1 +1,1 @@
-Wesh 
+Sont rassemblés ici des éléments relatifs à la gestion du projet, ils n'ont donc pas leur place dans le repo Nixwen.
